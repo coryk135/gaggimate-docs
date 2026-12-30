@@ -92,6 +92,7 @@ Unplug your machine to ensure there's no live connections while working on it.
   Work in a dry environment to prevent electrical hazards.</CB>
 <CB>Start by gathering all the materials and tools listed in the sourcing pages.</CB>
 <CB>Follow these guides if you haven't already: [Printed Parts](/docs/sourcing-printed-parts) and [Flashing](/docs/flashing).</CB>
+<Tokens type="info" icon>When flashing, you will need to flash **both** boards separately: plug in the **display** via USB and select **"Flash display"**, then plug in the **PCB** via USB and select **"Flash controller"**.</Tokens>
 <CB>Read through the entire guide first to make sure any questions will be cleared before the installation. You can always contact us for help or open a help thread on our [Discord](https://discord.gaggimate.eu/).</CB>
 <CB>Check the [Pinout](/docs/pinout) and prepare the [wires](/docs/wiring) if you didn't buy the kit.</CB>
 
@@ -140,7 +141,7 @@ You can check the wiring diagram for additional information.
   <Lightbox src={img_04} width={400} alt="" />
 </div>
 
-<CB>Remove the backing from the adhesive strips on the PCB part and try to stick the screen as straight and centered as possible. Place it in the base and close it gently with the cover. Be careful as the screen may fall apart easily if force is applied. There is no need to remove the plastic piece between in-between the screen and the board.</CB>
+<CB>Remove the backing from the adhesive strips on the PCB part and try to stick the screen as straight and centered as possible. Leaving the USB cable plugged in while aligning makes it much easier to verify the display is level before pressing it onto the adhesive. Place it in the base and close it gently with the cover. Be careful as the screen may fall apart easily if force is applied. There is no need to remove the plastic piece between in-between the screen and the board.</CB>
 
 <div className="flex flex-row gap-4">
   <Lightbox src={img_05} width={400} alt="" />
@@ -201,8 +202,7 @@ The picture above will show you where these labels should be placed for the butt
   <Lightbox src={img_17} width={400} alt="" />
   <Lightbox src={img_18} width={400} alt="" />
 </div>
-<Tokens type="info" icon>To make uninstallation of the brew thermostat as well of installation of the thermocouple easier, it's required to loosen the steam valve assembly and unscrew the group head from the case so you're able to tilt the boiler assembly.
-  You remove the steam knob and steam wand to gain even more space. After you're done with the install, re-assemble them before testing the machine.</Tokens>
+<Tokens type="info" icon>To make uninstallation of the brew thermostat as well as installation of the thermocouple easier, remove the steam knob and steam wand first (while the boiler is still secured), then loosen the steam valve assembly and remove the **four Allen bolts around the group head** underneath. With these four bolts removed, the boiler assembly can be tilted and maneuvered much more easily. After you're done with the install, re-assemble them before testing the machine.</Tokens>
 
 
 <div className="flex flex-row gap-4">
@@ -251,7 +251,7 @@ The picture above will show you where these labels should be placed for the butt
 
 ## 4. HV Wiring
 
-If your machine has the monoblock connectors it will take some extra effort the remove the wires from the connectors. Each has a clip retaining them into the housing. From the front of the connector there is a small opening below each individual connector and you can insert a thin screwdriver or similar in to lift the clip. You can then push the connector through from the front or (gently) pull it out from the back by the wire.
+If your machine has the monoblock connectors it will take some extra effort to remove the wires from the connectors. Each **metal spade connector itself has a small locking tab** that expands outward into a groove inside the plastic monoblock housing to hold it in place. From the front of the connector, insert a small flathead screwdriver (or thin pin) into the opening below the spade to lift/depress that metal tab out of the groove—it takes light leverage rather than force. Once the tab clears the groove, push the connector through from the front or gently pull it out from the back by the wire.
 If you have the monoblock connectors it's best to prepare the green and black cable from the kit now. The plastic shrouds need to be removed from the connectors in order for them to fit into the monoblock connectors when they are installed later and we want to reuse them sooner. You can remove the covers from the connectors in the same way as for the connectors from the monoblocks by depressing the connector clip with something thin.
 
 #### Steam Switch
@@ -264,6 +264,7 @@ The picture above shows how the steam switch is wired by default. On a machine w
 <Lightbox src={img_25} width={400} alt="" />
 
 <CB><b>Wire up S.5 to Neutral</b> - Remove the S.5 (white) from the left side of the steam switch (or the monoblock connector). If yours are monoblocks insert the connector into one of the shrouds removed from the other cable. Use the blue cable from the wiring kit to extend it to the N/Neutral connector of the PCB.</CB>
+<Tokens type="info" icon>**Connecting wires to the PCB:** For PCBs with spring-cage terminals, press down firmly on the **orange release tab** for that terminal, insert the wire end fully into the opening, and let go of the orange tab to clamp the wire in place. Give the wire a gentle tug to verify it is secure.</Tokens>
 
 <Lightbox src={img_26} width={400} alt="" />
 
@@ -298,7 +299,7 @@ When you're done, the brew switch (or monoblock connector) should look like this
 
 #### Pump/Three way valve
 
-<Tokens type="info" icon>If you're installing the pro kit you can do these steps together with # 6.1 where you remove the pump. It makes accessing the wires easier.</Tokens>
+<Tokens type="info" icon>If you're installing the pro kit you can do these steps together with **Section 5 (Pump removal)**. It makes accessing the wires easier.</Tokens>
 
 <div className="flex flex-row gap-4">
   <Lightbox src={img_32} width={400} alt="" />
@@ -325,6 +326,7 @@ When you're done, the brew switch (or monoblock connector) should look like this
 
 <CB>Free up a bit of space around the pump so you can remove the connectors from it.</CB>
 <CB>Remove the hose connecting it to the tank and the little spout on the bottom of the pump by pulling the spout downwards. The spout prevents it from being lifted out of the mount.</CB>
+<Tokens type="info" icon>**Alternative if the bottom spout is stuck:** Instead of removing the bottom spout and lifting the pump out, you can disconnect the braided hose from the boiler (by unscrewing its Allen bolts) and pull the silicone tank hoses up through the chassis holes to give yourself enough slack to maneuver the pump and hoses. Use a wrench to hold the white plastic pump outlet (that the OPV is screwed into) steady while unscrewing the black OPV—with this method, you do not need to remove the thermal fuse.</Tokens>
 
 
 <div className="flex flex-row gap-4">
@@ -334,7 +336,7 @@ When you're done, the brew switch (or monoblock connector) should look like this
 </div>
 
 <CB><b>Partially lift out the pump</b> - Pull the pump upwards and remove the lower rubber bracket from it (It is simply pushed onto the pump)</CB>
-<CB><b>Remove the thermal fuse</b> - While holding the pump at an angle you can now remove the thermal fuse. It is a small disk shaped component that is pushed into a pocket next to the connectors. ( In some machines this will be fixed with hot glue which can be peeled off.)</CB>
+<CB><b>Remove the thermal fuse</b> *(skip if using the braided-hose method above)* - While holding the pump at an angle you can now remove the thermal fuse. It is a small disk-shaped overheat safety component pushed into a pocket on the side of the pump next to the connectors (in some machines this is held with hot glue, which can be peeled off). Keep it safe—you will slide it back into this pocket during reassembly.</CB>
 
 <CB><b>Unscrew the OPV</b> - Now that the pump can freely move, rotate the pump to unscrew it from the black OPV on top.</CB>
 
@@ -361,7 +363,8 @@ When you're done, the brew switch (or monoblock connector) should look like this
 </div>
 
 <CB>Screw the combined piece onto the OPV as shown in the first picture above. It should sit at a similar angle as shown to make routing the tubes easier.</CB>
-<CB>Then screw the pump onto the new fitting by rotating it as you did before. When you feel the connection is tight and the pump sits in a way where you can reach the connectors, push it back into the lower rubber mount.</CB>
+<CB>Then screw the pump onto the new fitting by rotating it as you did before. <Tokens type="warn" icon>Be careful not to overtighten, as the pump has nylon threads that can strip easily.</Tokens> When the connection is snug and the pump sits in a way where you can reach the connectors, push it back into the lower rubber mount.</CB>
+<Tokens type="info" icon>**If you left the pump in place (braided-hose method):** You won't be able to rotate the pump itself. Instead, screw the combined fitting onto the pump while carefully moving the hoses out of the way as you rotate it, then reconnect the braided hose to the boiler.</Tokens>
 
 <div className="flex flex-row gap-4">
   <Lightbox src={img_114} width={400} alt="" />
@@ -381,7 +384,7 @@ When you're done, the brew switch (or monoblock connector) should look like this
 
 <CB>Push in the PTFE tube into the T-fitting.</CB>
 <CB>Screw the female push fitting onto the pressure transducer. This only need to be hand tight!</CB>
-<CB>Measure out a length of tube so that the transducer can lie horizontally on the bottom of the machine and cut it with the provided PTFE-cutter.</CB>
+<CB>Measure out a length of tube so that the transducer can lie horizontally on the bottom of the machine and cut it with the provided PTFE-cutter. Be sure to use the cutter rather than scissors or a knife—it makes it easy to get a clean, square (90°) cut so the push-to-connect fitting seals without leaks.</CB>
 
 <Tokens type="info" icon>The tube needs to be filled with water, you can either do that manually in this state or bleed it later.
   To do it later, run the pump on the machine so it builds some pressure in the boiler, then switch the machine off and **with the machine unplugged** unscrew the pressure transducer slightly so the air can be released from there.</Tokens>
@@ -439,7 +442,7 @@ The screen should turn on and show the Standby screen of GaggiMate. Touch the sc
 Before you close up the machine you'll want to run a pressure test of the system to catch any leaks. For this you can simply run the water mode for a while and see if anything needs fixing.
 
 ### Final Steps
-Reassemble the Machine: Carefully put the panels back on, ensuring that there are no pinched wires. <br />
+Reassemble the Machine: Reconnect the **two green/yellow grounding wires** to the tabs on the underside of the cupwarmer, then carefully put the panels back on, ensuring that there are no pinched wires. <br />
 
 <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative" role="alert">
   <strong class="font-bold text-red-700">Important</strong>: Conduct a Safety Check: Perform a final inspection to ensure everything is insulated and that there are no exposed wiring connections. <br />
